@@ -134,7 +134,7 @@
       "backgroundColor": null
     },
     {
-      "category": "gid://shopify/Collection/480182632756",
+      "category": "gid://shopify/Collection/480261636404",
       "name": "اشتري قطعة والتانية مجاناً",
       "layout": "twoColumn",
       "isSnapping": false,
@@ -288,8 +288,8 @@
       "backgroundColor": null
     },
     {
-      "category": "gid://shopify/Collection/480182632756",
-      "name": "اشتري قطعة والتانية مجاناً على كل المنتجات",
+      "category": "gid://shopify/Collection/478879940916",
+      "name": "جديد هذا الأسبوع",
       "layout": "twoColumn",
       "isSnapping": false,
       "borderRadius": 6,
@@ -433,8 +433,8 @@
       "backgroundColor": null
     },
     {
-      "category": "gid://shopify/Collection/478879940916",
-      "name": "جديد هذا الأسبوع",
+      "category": "gid://shopify/Collection/449646657844",
+      "name": "الأكثر مبيعًا",
       "layout": "twoColumn",
       "isSnapping": false,
       "borderRadius": 6,
@@ -1434,7 +1434,7 @@
       {
         "id": "1790599422525",
         "title": "القطعة التانية مجاناً",
-        "category": "gid://shopify/Collection/480182632756",
+        "category": "gid://shopify/Collection/480261636404",
         "children": []
       },
       {
